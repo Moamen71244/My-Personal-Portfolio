@@ -103,7 +103,7 @@ export default function Hero() {
             <div className="absolute inset-0 bg-gradient-to-tr from-violet-500/20 to-fuchsia-500/20 rounded-[2rem] blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-70"></div>
             <div className="relative w-full h-full rounded-full overflow-hidden border border-zinc-200 dark:border-zinc-800 bg-white/50 dark:bg-zinc-900/80 backdrop-blur-xl shadow-2xl flex items-center justify-center transform group-hover:-translate-y-2 transition-transform duration-500">
               <img 
-                src="/MyPhoto2.jpg" 
+                src="MyPhoto2.jpg" 
                 alt={`${PROFILE.name} - ${PROFILE.role}`}
                 className="object-cover transform translate-y-[13%] opacity-95 group-hover:opacity-100 transition-opacity duration-500"
               />

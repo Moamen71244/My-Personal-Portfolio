@@ -6,7 +6,7 @@ export const PROFILE = {
     github: "https://github.com/Moamen71244",
     linkedin: "https://linkedin.com/in/moamen-ahmed-3492823a3",
     facebook: "https://www.facebook.com/moamen.ahmed.811158",
-    resume: "./assets/Resume/Moamen_Ahmed_CV.pdf"
+    resume: "assets/Resume/Moamen_Ahmed_CV.pdf"
 };
 
 export const SKILLS = [
@@ -23,7 +23,7 @@ export const PROJECTS = [
         tech: ["HTML", "CSS", "JavaScript", "OOP"],
         demo: "https://moamen71244.github.io/GameArena/",
         code: "https://github.com/Moamen71244/GameArena",
-        image: "./assets/images/ProjectGames.png",
+        image: "assets/images/ProjectGames.png",
         featured: true
     },
     {
@@ -40,16 +40,16 @@ export const PROJECTS = [
         id: 3,
         title: "Expense Management Dashboard",
         description: "A comprehensive dashboard for managing personal expenses, tracking spending habits, and visualizing financial data.",
-        tech: ["HTML", "CSS", "JavaScript", "OOP","Bootstrap"],
+        tech: ["HTML", "CSS", "JavaScript", "OOP", "Bootstrap"],
         demo: "https://moamen71244.github.io/mudabir/",
         code: "https://github.com/Moamen71244/mudabir",
-        image: "./assets/images/ProjectDashboard.jpg",
+        image: "assets/images/ProjectDashboard.jpg",
         featured: true
     }
 ];
 
 export const EXPERIENCE = [
-    { 
+    {
         id: 1,
         role: "Student",
         company: "Faculty of Computers and Information",
